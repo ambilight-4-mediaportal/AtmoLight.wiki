@@ -1,7 +1,6 @@
 ##General Questions
 
 __Question:__ What is AtmoLight?
-
 __Answer:__ AtmoLight is a MediaPortal plugin that allows to send the screen content directly to your target software, making this way more efficient and cpu friendly. AtmoLight also acts as a remote for your target software, allowing the user to enable or disable the leds, aswell as change effects and lots more. It is highly recommended that you use the AtmoLight plugin, if you want to use MediaPortal and your ambilight.
 
 <br>
