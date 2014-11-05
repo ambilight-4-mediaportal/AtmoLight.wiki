@@ -2,15 +2,12 @@
 
 __Question:__ What is AtmoLight?
 <br>__Answer:__ AtmoLight is a MediaPortal plugin that allows to send the screen content directly to your target software, making this way more efficient and cpu friendly. AtmoLight also acts as a remote for your target software, allowing the user to enable or disable the leds, aswell as change effects and lots more. It is highly recommended that you use the AtmoLight plugin, if you want to use MediaPortal and your ambilight.
-<br><br>
+<br><br><br>
 __Question:__ What are these "targets" you talk about?
 <br>__Answer:__ We call the software that AtmoLight controls a target. For example, if you use AtmoWin in addition to AtmoLight, then AtmoWin is the target you use. If you use a RapsberryPi with Hyperion, then Hyperion is the target.
-
-<br>
-
+<br><br><br>
 __Question:__ What is AtmoWin?
-
-__Answer:__ AtmoWin is a standalone software that analyses the content on you screen and then sends the colors to your Ambilight controller (Arduino, SEDU and so on).
+<br>__Answer:__ AtmoWin is a standalone software that analyses the content on you screen and then sends the colors to your Ambilight controller (Arduino, SEDU and so on).
 
 <br>
 
