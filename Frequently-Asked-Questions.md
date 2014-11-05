@@ -11,47 +11,27 @@ __Question:__ What is AtmoWin?
 <br><br><br>
 __Question:__ What is Hyperion?
 <br>__Answer:__ Hyperion is a network controlled Ambilight system which is fully supported by AtmoLight. It's usually installed on an Raspberry Pi and you can find more about it on the Hyperion Wiki page.
-
-<br>
-
+<br><br><br>
 __Question:__ What is Hue?
-
-__Answer:__ Hue is a system Philips developed to support remotely control lights. AtmoLight does support it indirectly by means of an application called AtmoHue and you can find more about it in the AtmoHue forum thread listed under Useful Links.
-
-<br>
-
+<br>__Answer:__ Hue is a system Philips developed to support remotely control lights. AtmoLight does support it indirectly by means of an application called AtmoHue and you can find more about it in the AtmoHue forum thread listed under Useful Links.
+<br><br><br>
 __Question:__ My video playback stutters/I have a lot of dropped frames. How can i fix this?
-
-__Answer:__ Make sure that AtmoLight uses the "MediaPortal Liveview Mode". This way AtmoLight handles the capturing of the screen and not your target software. As AtmoLight can work directly with MediaPortal rendering assets this is way faster. Open the MediaPortal Configuration, navigate to Plugins and open the AtmoLight configuration. For Video/TV/Recordings choose "MediaPortal Liveview Mode". Click Save and exit MediaPortal Configuration with OK.
-
-<br>
-
+<br>__Answer:__ Make sure that AtmoLight uses the "MediaPortal Liveview Mode". This way AtmoLight handles the capturing of the screen and not your target software. As AtmoLight can work directly with MediaPortal rendering assets this is way faster. Open the MediaPortal Configuration, navigate to Plugins and open the AtmoLight configuration. For Video/TV/Recordings choose "MediaPortal Liveview Mode". Click Save and exit MediaPortal Configuration with OK.
+<br><br><br>
 __Question:__ What does the frequency mean for the delay feature?
-
-__Answer:__ During implementation of the delay feature we discovered that the delay depends on the refresh rate of your monitor/tv. For example, on the same system a video played with 50hz needs more delay than a video played with 24hz. AtmoLight can calculate the delay for every refreshrate, if you define one delay at one refresh rate. To set this up, simply start a video, figure out the needed delay and then note the refresh rate the video was playing at.
-
-<br><br>
-
+<br>__Answer:__ During implementation of the delay feature we discovered that the delay depends on the refresh rate of your monitor/tv. For example, on the same system a video played with 50hz needs more delay than a video played with 24hz. AtmoLight can calculate the delay for every refreshrate, if you define one delay at one refresh rate. To set this up, simply start a video, figure out the needed delay and then note the refresh rate the video was playing at.
+<br><br><br><br>
 ##MediaPortal 1 Specific Questions
-
 __Question:__ I can't open the context menu/toggle leds/switch profile with the color buttons. What is wrong (MediaPortal 1)?
-
-__Answer:__ You will need to add some new actions to the remote buttons. Open MediaPortal Configuration and navigate to Remotes. In the tab for you remote press on Mapping (for some remotes press Learn and then Mapping). Navigate to "Teletext specific buttons", here you can see the 4 color buttons. Open the button you want to use (e.g. red). Under "No Condition" you will have to add the action "Remote Red Button". This way everytime you press red, no matter where you are in MediaPortal, the "Remote Red Button" action gets triggered and AtmoLight gets informed. Repeat this for all the buttons you want to use.
+<br>__Answer:__ You will need to add some new actions to the remote buttons. Open MediaPortal Configuration and navigate to Remotes. In the tab for you remote press on Mapping (for some remotes press Learn and then Mapping). Navigate to "Teletext specific buttons", here you can see the 4 color buttons. Open the button you want to use (e.g. red). Under "No Condition" you will have to add the action "Remote Red Button". This way everytime you press red, no matter where you are in MediaPortal, the "Remote Red Button" action gets triggered and AtmoLight gets informed. Repeat this for all the buttons you want to use.
 ![](http://forum.team-mediaportal.com/attachments/upload_2014-5-25_16-8-8-png.151019/)
-
-<br>
-
+<br><br><br>
 __Question:__ I choose "MediaPortal Liveview Mode" for Music, Radio or GUI/Menu, but its not working. Why (MediaPortal 1)?
-
-__Answer:__ To use the MediaPortal Liveview Mode outside of video playback you will need a patched MediaPortal.exe. You can find the exe here: https://ambilight-4-mediaportal.googlecode.com/git/MediaPortal/MediaPortal.exe/
+<br>__Answer:__ To use the MediaPortal Liveview Mode outside of video playback you will need a patched MediaPortal.exe. You can find the exe here: https://ambilight-4-mediaportal.googlecode.com/git/MediaPortal/MediaPortal.exe/
 If you use a version that has no patch yet, please let me know and i will generate one for you.
-
-<br><br>
-
+<br><br><br><br>
 ##AtmoWin Specific Questions
-
 __Question:__ AtmoLight cant connect to AtmoWin, what can i do?
-
-__Answer:__ AtmoWin needs to register its COM interface first. To achieve this, open the command prompt (Win+R and type cmd), navigate to the AtmoWin directory (C:\ProgramData\Team MediaPortal\MediaPortal\Atmowin) and then execute "AtmoWinA.exe /register".
+<br>__Answer:__ AtmoWin needs to register its COM interface first. To achieve this, open the command prompt (Win+R and type cmd), navigate to the AtmoWin directory (C:\ProgramData\Team MediaPortal\MediaPortal\Atmowin) and then execute "AtmoWinA.exe /register".
 If you have connection issues after resume, you should take a look at this thread:
 http://forum.team-mediaportal.com/t...o-com-reconnect-on-sleep-resume-beta4.126160/
