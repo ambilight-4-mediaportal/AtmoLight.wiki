@@ -1,4 +1,4 @@
-##General Questions##
+##General Questions
 
 __Question:__ What is AtmoLight?
 
@@ -42,7 +42,7 @@ __Answer:__ During implementation of the delay feature we discovered that the de
 
 <br><br>
 
-##MediaPortal 1 Specific Questions##
+##MediaPortal 1 Specific Questions
 
 __Question:__ I can't open the context menu/toggle leds/switch profile with the color buttons. What is wrong (MediaPortal 1)?
 
@@ -58,7 +58,7 @@ If you use a version that has no patch yet, please let me know and i will genera
 
 <br><br>
 
-##AtmoWin Specific Questions##
+##AtmoWin Specific Questions
 
 __Question:__ AtmoLight cant connect to AtmoWin, what can i do?
 
