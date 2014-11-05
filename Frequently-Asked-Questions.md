@@ -8,12 +8,9 @@ __Question:__ What are these "targets" you talk about?
 <br><br><br>
 __Question:__ What is AtmoWin?
 <br>__Answer:__ AtmoWin is a standalone software that analyses the content on you screen and then sends the colors to your Ambilight controller (Arduino, SEDU and so on).
-
-<br>
-
+<br><br><br>
 __Question:__ What is Hyperion?
-
-__Answer:__ Hyperion is a network controlled Ambilight system which is fully supported by AtmoLight. It's usually installed on an Raspberry Pi and you can find more about it on the Hyperion Wiki page.
+<br>__Answer:__ Hyperion is a network controlled Ambilight system which is fully supported by AtmoLight. It's usually installed on an Raspberry Pi and you can find more about it on the Hyperion Wiki page.
 
 <br>
 
