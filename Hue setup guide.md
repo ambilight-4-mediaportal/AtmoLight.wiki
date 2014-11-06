@@ -16,9 +16,9 @@ AtmoHue is Windows application which allows you to receive color commands from A
 
 Install the test version of AtmoLight located in this forum thread (attached in first post):
 
-(http://forum.team-mediaportal.com/threads/atmohue-beta-philips-hue-support-for-atmolight-atmowin.128252/)
+http://forum.team-mediaportal.com/threads/atmohue-beta-philips-hue-support-for-atmolight-atmowin.128252/
 
-and double click on machine which runs Mediaportal.
+and execute this file on the machine which runs Mediaportal.
 
 ### Step 2
 
