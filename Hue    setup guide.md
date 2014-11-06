@@ -45,6 +45,7 @@ You could input an remote IP address here if you're running AtmoHue on another m
 
 On first time use click the **Locate and register to bridge** button, if you're using Window 8 tick the box above it as well.
 It should list the Bridge IP address once it has found your bridge, if not you can also input your bridge IP address manually.
+
 The App name and key you can keep default but recommend to change that to something unique, tick the “Enable remote API” box to enable support for AtmoLight and restart AtmoHue afterwards.
 
 ![Step 5](http://oi61.tinypic.com/ipxhg5.jpg)
