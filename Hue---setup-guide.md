@@ -14,27 +14,28 @@ AtmoHue is Windows application which allows you to receive color commands from A
 
 # Atmolight + AtmoHue
 
-## Step 1
+### Step 1
+
 Install the test version of AtmoLight located in this forum thread (attached in first post):
 
 (http://forum.team-mediaportal.com/threads/atmohue-beta-philips-hue-support-for-atmolight-atmowin.128252/)
 
 and double click on machine which runs Mediaportal.
 
-## Step 2
+### Step 2
 
 Select the AtmoLight plugin and press Config
 
 ![Step 2](http://oi62.tinypic.com/315mww2.jpg)
 
-## Step 3
+### Step 3
 
 Tick the Hue option, can keep the rest default but would change “Disable Leds between” to 0:00 and 00:00 as otherwise the lights will stay off between 08:00 and 21:00.
 Make sure you setup the Effect Settings correctly for Video/Music etc..
 
 ![Step 3](http://oi62.tinypic.com/1zl6erq.jpg)
 
-## Step 4
+### Step 4
 
 The default settings are fine but just in case make sure they look like this.
 You could input an remote IP address here if you're running AtmoHue on another machine but depending on the network (wired/wi-fi) it might add some delays.
@@ -42,21 +43,27 @@ You could input an remote IP address here if you're running AtmoHue on another m
 ![Step 4](http://oi57.tinypic.com/2rx7ma1.jpg)
 
 
-## Step 5
+### Step 5
+
 For first time use click the **Locate and register to bridge** button, if you're using window tick the box above it as wel.
 The App name and key you can keep default but recommend to change that to something unique, tick the “Enable remote API” box and make sure your settings look the same.
 
 ![Step 5](http://oi61.tinypic.com/ipxhg5.jpg)
 
-## Step 6
+### Step 6
 
 Add the led devices you want to use and optionally you can assign a location to them.
 
 ![Step 6](http://oi58.tinypic.com/2lmpf2h.jpg)
 
-## Step 7
+### Step 7
 
 Make sure AtmoHue remains running and start Mediaportal, start your media and your Hue lights should turn on :)
+
+For any questions and support you can use the official forum thread:
+
+(http://forum.team-mediaportal.com/threads/atmohue-beta-philips-hue-support-for-atmolight-atmowin.128252/)
+
 
 # FAQ
 
