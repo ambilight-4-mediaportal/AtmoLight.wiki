@@ -43,7 +43,7 @@ You could input an remote IP address here if you're running AtmoHue on another m
 
 ### Step 5
 
-For first time use click the **Locate and register to bridge** button, if you're using Window 8 tick the box above it as well.
+On first time use click the **Locate and register to bridge** button, if you're using Window 8 tick the box above it as well.
 The App name and key you can keep default but recommend to change that to something unique, tick the “Enable remote API” box and make sure your settings look the same.
 
 ![Step 5](http://oi61.tinypic.com/ipxhg5.jpg)
