@@ -6,9 +6,7 @@ AtmoHue is Windows application which allows you to receive color commands from A
 
 - Receive color commands over network and forwards those to the Hue (only supported in AtmoLight at the moment)
 - Complete control of color settings and delays
-- Calibrate colors to increase color correctness depending on your Hue Light (experimental tab), it does this based on the X/Y/Z on a color map:
-
-(http://www.developers.meethue.com/documentation/core-concepts)
+- Calibrate colors to increase color correctness depending on your Hue Light (experimental tab), it does this based on the [X/Y/Z on a color map](http://www.developers.meethue.com/documentation/core-concepts) 
 
 - Integration with Mediaportal thru AtmoLight (Recommended) or AtmoWin (Experimental)
 
