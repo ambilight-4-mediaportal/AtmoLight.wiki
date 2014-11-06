@@ -67,9 +67,9 @@ For any questions and support you can use the official forum thread:
 
 # FAQ
 
-Q: AtmoLight refuses to connect to Atmo Hue.
-A: Most likely your firewall is blocking the connection or you configured the wrong IP address or port in AtmoLight (Hue tab) and/or AtmoHue (Remote control API).
+**Q: **AtmoLight refuses to connect to Atmo Hue.
+**A: **Most likely your firewall is blocking the connection or you configured the wrong IP address or port in AtmoLight (Hue tab) and/or AtmoHue (Remote control API).
 
-Q: Even with the Colors tests the lights on my Hue will not turn on.
-A: Make sure you completed the first registration as per Step 5 of the Atmolight setup guide, if you changed your app name or app key afterwards you need to re-register as well.
+**Q: **Even with the Colors tests the lights on my Hue will not turn on.
+**A: **Make sure you completed the first registration as per Step 5 of the Atmolight setup guide, if you changed your app name or app key afterwards you need to re-register as well.
 Also if it loses connection to your Hue Bridge while AtmoHue is running you need to restart AtmoHue (for the time being) 
