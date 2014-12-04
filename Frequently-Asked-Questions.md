@@ -34,4 +34,4 @@ If you use a version that has no patch yet, please let me know and i will genera
 __Question:__ AtmoLight cant connect to AtmoWin, what can i do?
 <br>__Answer:__ AtmoWin needs to register its COM interface first. To achieve this, open the command prompt (Win+R and type cmd), navigate to the AtmoWin directory (C:\ProgramData\Team MediaPortal\MediaPortal\Atmowin) and then execute "AtmoWinA.exe /register".
 If you have connection issues after resume, you should take a look at this thread:
-http://forum.team-mediaportal.com/t...o-com-reconnect-on-sleep-resume-beta4.126160/
+http://forum.team-mediaportal.com/threads/atmowakehelper-beta6-solution-for-auto-com-reconnect-on-sleep-resume.126160/
