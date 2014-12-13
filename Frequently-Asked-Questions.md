@@ -35,3 +35,10 @@ __Question:__ AtmoLight cant connect to AtmoWin, what can i do?
 <br>__Answer:__ AtmoWin needs to register its COM interface first. To achieve this, open the command prompt (Win+R and type cmd), navigate to the AtmoWin directory (C:\ProgramData\Team MediaPortal\MediaPortal\Atmowin) and then execute "AtmoWinA.exe /register".
 If you have connection issues after resume, you should take a look at this thread:
 http://forum.team-mediaportal.com/threads/atmowakehelper-beta6-solution-for-auto-com-reconnect-on-sleep-resume.126160/
+<br><br><br>
+__Question:__ The colors dont seem right. How do i fix that?
+<br>__Answer:__ AtmoWin and many other ambilight programs expect the leds to be perfect. However they are not. The 3 different colors (red, green, blue) do not all have the same brightness. So we need to adjust some settings to get a nice result.
+Click on the "Configure software adjustment" button. Now we can adjust a lot of levels. We recommend to first change the gamma. In short, gamma will adjust the brightness. To get brightness levels that are similar to the ones from your tv you have use the same gamma as your tv does. If you dont know what value your tv is using or cant test it, use 2.2 (optimal value for tvs). Also dont forget to enable gamma adjustment by changing the mode to "Global".
+Now you can adjust the rgb values. The idea for the leds to display a perfect white. If you feel your leds are to blue, then lower the blue value, and so on. After you have done that, you may want to play some videos and when you see that one color is to dominant or to low, adjust the levels accordingly.
+The end result should look something like this:
+![](http://i.imgur.com/kngcIZl.png)
