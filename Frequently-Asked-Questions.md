@@ -20,6 +20,10 @@ __Question:__ My video playback stutters/I have a lot of dropped frames. How can
 <br><br><br>
 __Question:__ What does the frequency mean for the delay feature?
 <br>__Answer:__ During implementation of the delay feature we discovered that the delay depends on the refresh rate of your monitor/tv. For example, on the same system a video played with 50hz needs more delay than a video played with 24hz. AtmoLight can calculate the delay for every refreshrate, if you define one delay at one refresh rate. To set this up, simply start a video, figure out the needed delay and then note the refresh rate the video was playing at.
+<br><br><br>
+__Question:__ The colors dont seem right. What can i do?
+<br>__Answer:__ Chances are that everything is setup to use RGB values. But many leds actually use BGR or GRB, or another order. Playback one of the many demo videos for ambilights. You can find thoose on youtube. You want one that only displays different colors on the whole screen. It should be obvious what is wrong right away. If the screen shows red but your leds are blue then you have to switch R and B and so on. You can change these options in the config file of your hardware or with a specific tool to access the firmware of your hardware.
+If you have done this and still have problems with wrong colors, especially where red, green and blue mix, finetune your system further by performing a "White adjustment".
 <br><br><br><br>
 ##MediaPortal 1 Specific Questions
 __Question:__ I can't open the context menu/toggle leds/switch profile with the color buttons. What is wrong?
@@ -36,7 +40,7 @@ __Question:__ AtmoLight cant connect to AtmoWin, what can i do?
 If you have connection issues after resume, you should take a look at this thread:
 http://forum.team-mediaportal.com/threads/atmowakehelper-beta6-solution-for-auto-com-reconnect-on-sleep-resume.126160/
 <br><br><br>
-__Question:__ The colors dont seem right. How do i fix that?
+__Question:__ How does Color/White adjustment work?
 <br>__Answer:__ AtmoWin and many other ambilight programs expect the leds to be perfect. However they are not. The 3 different colors (red, green, blue) do not all have the same brightness. So we need to adjust some settings to get a nice result.
 Click on the "Configure software adjustment" button. Now we can adjust a lot of levels. We recommend to first change the gamma. In short, gamma will adjust the brightness. To get brightness levels that are similar to the ones from your tv you have use the same gamma as your tv does. If you dont know what value your tv is using or cant test it, use 2.2 (optimal value for tvs). Also dont forget to enable gamma adjustment by changing the mode to "Global".
 Now you can adjust the rgb values. The idea is for the leds to display a perfect white. If you feel your leds are to blue, then lower the blue value, and so on. After you have done that, you may want to play some videos and when you see that one color is to dominant or to low, adjust the levels accordingly.
