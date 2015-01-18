@@ -14,16 +14,16 @@ You can select more than just one target software. This is usefull if you for ex
 ### Effect settings
 You can setup what effect should be activated in which situation. Please note that not every target software supports every effect. AtmoLight will only show you the effects that are support by atleast one of your choosen target softwares. If you select an effect that is only supported by one target software then the others will show black instead.
 
-**Effects**<br>
-LEDs disabled: All leds and lamp become black<br>
-MediaPortal Live Mode: AtmoLight will capture the screen and send the data to your target software<br>
-Static Color: A predefined color is shown<br>
-GIF Reader: A predefined gif file gets loaded in the background and will be played back on your leds<br>
-VU Meter: The leds will react to the sound of your music<br>
-VU Meter Rainbow: Like _VU Meter_ but more colorfull<br>
-External Live Mode: Your target software should take care of the screen capturing<br>
-AtmoWin Colorchanger: AtmoWin specific effect that changes the color of the leds randomly<br>
-AtmoWin Colorchanger LR: Similar to _AtmoWin Colorchanger_ but only the side leds will change color<br>
+The available effects are:<br>
+**LEDs disabled**: All leds and lamp become black<br>
+**MediaPortal Live Mode**: AtmoLight will capture the screen and send the data to your target software<br>
+**Static Color**: A predefined color is shown<br>
+**GIF Reader**: A predefined gif file gets loaded in the background and will be played back on your leds<br>
+**VU Meter**: The leds will react to the sound of your music<br>
+**VU Meter Rainbow**: Like _VU Meter_ but more colorfull<br>
+**External Live Mode**: Your target software should take care of the screen capturing<br>
+**AtmoWin Colorchanger**: AtmoWin specific effect that changes the color of the leds randomly<br>
+**AtmoWin Colorchanger LR**: Similar to _AtmoWin Colorchanger_ but only the side leds will change color<br>
 
 ### Static Color
 This is where you can setup the color that should be displayed when you choose the effect _Static Color_.
