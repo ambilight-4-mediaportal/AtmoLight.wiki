@@ -23,7 +23,7 @@ Change the IP address or hostname to match the one of your Raspberry Pi.
 
 - Which do I use IP or hostname?
 
-Since AtmoLight 1.15 we added the ability to use the hostname or mDNS hostname of your Raspberry Pi device, the mDNS hostname means that locally your machine can always be reached without having to setup any static IP address or any router config.
+Since AtmoLight 1.15 we added the ability to use the hostname or mDNS hostname of your Raspberry Pi device, the mDNS hostname means that locally your machine can always be reached without having to setup any static IP address or any router config for that matter.
 
 On Windows it requires you to have Apple Bonjour installed:
 
@@ -36,7 +36,6 @@ Your mDNS hostname is always formatted with your device hostname like this:
 `<hostname>.local`
 
 For instance your mDNS hostname by default on OpenElec is called "Openelec.local" as its hostname is OpenElec, once the IP  for the hostname changes AtmoLight will automatically resolve the new one.
-See the below setup screenshot for an example AtmoLight config.
 
 In short the hostname is the recommended setup as it provides the easiest way to connect Hyperion with AtmoLight.
 
