@@ -37,8 +37,10 @@ If you use a version that has no patch yet, please let me know and i will genera
 ##AtmoWin Specific Questions
 __Question:__ AtmoLight cant connect to AtmoWin, what can i do?
 <br>__Answer:__ AtmoWin needs to register its COM interface first. To achieve this, open the command prompt (Win+R and type cmd), navigate to the AtmoWin directory (C:\ProgramData\Team MediaPortal\MediaPortal\Atmowin) and then execute "AtmoWinA.exe /register".
-If you have connection issues after resume, you should take a look at this thread:
-http://forum.team-mediaportal.com/threads/atmowakehelper-beta6-solution-for-auto-com-reconnect-on-sleep-resume.126160/
+
+If you have connection issues after resume you can enabled AtmoWakeHelper in the AtmoLight configuration window under the AtmoWin tab.<br>
+You need to set to your AtmoWin COM port (the one from your initial AtmoWin setup) and can adjust times if needed as some machines take longer during resume but the defaults should be alright for most.
+
 <br><br><br>
 __Question:__ How does Color/White adjustment work?
 <br>__Answer:__ AtmoWin and many other ambilight programs expect the leds to be perfect. However they are not. The 3 different colors (red, green, blue) do not all have the same brightness. So we need to adjust some settings to get a nice result.
