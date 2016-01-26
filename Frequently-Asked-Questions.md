@@ -21,7 +21,7 @@ __Question:__ My video playback stutters/I have a lot of dropped frames. How can
 __Question:__ What does the frequency mean for the delay feature?
 <br>__Answer:__ During implementation of the delay feature we discovered that the delay depends on the refresh rate of your monitor/tv. For example, on the same system a video played with 50hz needs more delay than a video played with 24hz. AtmoLight can calculate the delay for every refreshrate, if you define one delay at one refresh rate. To set this up, simply start a video, figure out the needed delay and then note the refresh rate the video was playing at.
 <br><br><br>
-__Question:__ The colors dont seem right. What can i do?
+__Question:__ The colors don't seem right. What can i do?
 <br>__Answer:__ Chances are that everything is setup to use RGB values. But many leds actually use BGR or GRB, or another order. Playback one of the many demo videos for ambilights. You can find thoose on youtube. You want one that only displays different colors on the whole screen. It should be obvious what is wrong right away. If the screen shows red but your leds are blue then you have to switch R and B and so on. You can change these options in the config file of your hardware or with a specific tool to access the firmware of your hardware.
 If you have done this and still have problems with wrong colors, especially where red, green and blue mix, finetune your system further by performing a "White adjustment".
 <br><br><br><br>
@@ -40,6 +40,13 @@ __Question:__ AtmoLight cant connect to AtmoWin, what can i do?
 
 If you have connection issues after resume you can enabled AtmoWakeHelper in the AtmoLight configuration window under the AtmoWin tab.<br>
 You need to set to your AtmoWin COM port (the one from your initial AtmoWin setup) and can adjust times if needed as some machines take longer during resume but the defaults should be alright for most.
+
+AtmoWakeHelper requires to run its sub process (USBDeview) as administrator so might require additional setup if you have UAC set up strictly (default), to run it as administrator you need to do the following:
+
+- Navigate to C:\Program Files (x86)\Team MediaPortal\MediaPortal
+- Right click on USBDeview.exe or USBDeview-86.exe if you're on 32bit windows and select Properties from the context menu.
+- Click on the Compatibility tab and tick the "Run this program as an administrator" box.
+- Now press Apply and Ok to close the window, AtmoWakeHelper can now properly control your COM ports.
 
 <br><br><br>
 __Question:__ How does Color/White adjustment work?
